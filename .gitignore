@@ -1,39 +1,7 @@
-# --- Python ---
-__pycache__/
-*.py[cod]
-*$py.class
-*.so
-.Python
-env/
 venv/
+env/
 .venv/
-pip-log.txt
-pip-delete-this-directory.txt
-dist/
-build/
-*.egg-info/
-
-# --- Bases de Datos ---
-# No queremos subir la base de datos local de SQLite
-clientes/clientes.db
-*.sqlite3
-*.db
-
-# --- Variables de Entorno / Secretos ---
-.env
-.flaskenv
-
-# --- IDEs y Editores ---
-.vscode/
-.idea/
-*.swp
-*.swo
-.DS_Store
-
-# --- Logs ---
-*.log
-logs/
-
-# --- Archivos de Sistema ---
-Thumbs.db
-desktop.ini
+bin/
+include/
+lib/
+pyvenv.cfg
